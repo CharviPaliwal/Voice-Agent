@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Environment Variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Database
+*.db
+*.sqlite3
+
+# Generated audio
+audio/*.mp3
+
+# Node
+node_modules/
+
+# Build
+dist/
+build/
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# ChromaDB (if applicable)
+chroma_db/
+
+# Coverage
+.coverage
+htmlcov/
+# Environment
+.env
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Generated audio
+*.mp3
+*.wav
+*.m4a
+
+# Keep the audio folder but ignore generated files
+audio/*.mp3
+audio/*.wav
+audio/*.m4a
+
+# Node
+node_modules/
+
+# Logs
+*.log

@@ -1,0 +1,1056 @@
+[
+    {
+        "agent_id": "AGT001",
+        "employee_code": "HH0001",
+        "name": "Rajat Mathur",
+        "designation": "Senior Property Consultant",
+        "city": "Jodhpur",
+        "phone": "+91 9188522226",
+        "email": "rajat.mathur@haveliandhouses.com",
+        "experience_years": 1,
+        "languages": [
+            "Hindi",
+            "English",
+            "Marwari",
+            "Gujarati"
+        ],
+        "specialization": "Luxury Homes",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ040",
+                "project_name": "Arihant Royal Square"
+            },
+            {
+                "project_id": "PROJ042",
+                "project_name": "Ashiana Lake Square"
+            },
+            {
+                "project_id": "PROJ020",
+                "project_name": "Arihant Signature Plaza"
+            }
+        ],
+        "rating": 4.5,
+        "available": true,
+        "weekly_off": "Tuesday"
+    },
+    {
+        "agent_id": "AGT002",
+        "employee_code": "HH0002",
+        "name": "Vihaan Mathur",
+        "designation": "Sales Manager",
+        "city": "Ajmer",
+        "phone": "+91 9278176750",
+        "email": "vihaan.mathur@haveliandhouses.com",
+        "experience_years": 1,
+        "languages": [
+            "Marwari",
+            "English",
+            "Hindi",
+            "Gujarati"
+        ],
+        "specialization": "Premium Projects",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ055",
+                "project_name": "Mahima Sky Tower"
+            },
+            {
+                "project_id": "PROJ068",
+                "project_name": "Mahima Grand Estate"
+            },
+            {
+                "project_id": "PROJ006",
+                "project_name": "Skyline Silver Tower"
+            }
+        ],
+        "rating": 5.0,
+        "available": true,
+        "weekly_off": "Monday"
+    },
+    {
+        "agent_id": "AGT003",
+        "employee_code": "HH0003",
+        "name": "Pooja Joshi",
+        "designation": "Senior Property Consultant",
+        "city": "Ajmer",
+        "phone": "+91 9789516800",
+        "email": "pooja.joshi@haveliandhouses.com",
+        "experience_years": 4,
+        "languages": [
+            "English",
+            "Hindi",
+            "Marwari",
+            "Gujarati"
+        ],
+        "specialization": "First Time Buyers",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ023",
+                "project_name": "Blue Harmony County"
+            },
+            {
+                "project_id": "PROJ005",
+                "project_name": "Blue Palm Square"
+            },
+            {
+                "project_id": "PROJ065",
+                "project_name": "Skyline Silver Villas"
+            },
+            {
+                "project_id": "PROJ055",
+                "project_name": "Mahima Sky Tower"
+            }
+        ],
+        "rating": 4.3,
+        "available": true,
+        "weekly_off": "Tuesday"
+    },
+    {
+        "agent_id": "AGT004",
+        "employee_code": "HH0004",
+        "name": "Diya Sharma",
+        "designation": "Property Consultant",
+        "city": "Jaipur",
+        "phone": "+91 9876349643",
+        "email": "diya.sharma@haveliandhouses.com",
+        "experience_years": 15,
+        "languages": [
+            "English",
+            "Gujarati",
+            "Marwari",
+            "Hindi"
+        ],
+        "specialization": "Villas",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ063",
+                "project_name": "Elite Royal Plaza"
+            },
+            {
+                "project_id": "PROJ045",
+                "project_name": "Skyline Central Retreat"
+            }
+        ],
+        "rating": 4.9,
+        "available": false,
+        "weekly_off": "Thursday"
+    },
+    {
+        "agent_id": "AGT005",
+        "employee_code": "HH0005",
+        "name": "Siddharth Soni",
+        "designation": "Property Consultant",
+        "city": "Udaipur",
+        "phone": "+91 9279765791",
+        "email": "siddharth.soni@haveliandhouses.com",
+        "experience_years": 11,
+        "languages": [
+            "English",
+            "Hindi"
+        ],
+        "specialization": "Luxury Homes",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ048",
+                "project_name": "Royal Central Park"
+            },
+            {
+                "project_id": "PROJ049",
+                "project_name": "Apex Grand Homes"
+            },
+            {
+                "project_id": "PROJ018",
+                "project_name": "Manglam Silver Square"
+            },
+            {
+                "project_id": "PROJ051",
+                "project_name": "Royal Grand Tower"
+            },
+            {
+                "project_id": "PROJ057",
+                "project_name": "Apex Lake Retreat"
+            }
+        ],
+        "rating": 4.3,
+        "available": true,
+        "weekly_off": "Thursday"
+    },
+    {
+        "agent_id": "AGT006",
+        "employee_code": "HH0006",
+        "name": "Vihaan Soni",
+        "designation": "Relationship Manager",
+        "city": "Ajmer",
+        "phone": "+91 9905616965",
+        "email": "vihaan.soni@haveliandhouses.com",
+        "experience_years": 5,
+        "languages": [
+            "English",
+            "Marwari",
+            "Gujarati"
+        ],
+        "specialization": "Investment Properties",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ061",
+                "project_name": "Mahima Elite Oasis"
+            },
+            {
+                "project_id": "PROJ005",
+                "project_name": "Blue Palm Square"
+            },
+            {
+                "project_id": "PROJ039",
+                "project_name": "Blue Lake Residency"
+            },
+            {
+                "project_id": "PROJ068",
+                "project_name": "Mahima Grand Estate"
+            }
+        ],
+        "rating": 4.4,
+        "available": true,
+        "weekly_off": "Tuesday"
+    },
+    {
+        "agent_id": "AGT007",
+        "employee_code": "HH0007",
+        "name": "Vivaan Bansal",
+        "designation": "Sales Manager",
+        "city": "Ajmer",
+        "phone": "+91 9738908177",
+        "email": "vivaan.bansal@haveliandhouses.com",
+        "experience_years": 11,
+        "languages": [
+            "Gujarati",
+            "English",
+            "Hindi",
+            "Marwari"
+        ],
+        "specialization": "Villas",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ055",
+                "project_name": "Mahima Sky Tower"
+            },
+            {
+                "project_id": "PROJ005",
+                "project_name": "Blue Palm Square"
+            }
+        ],
+        "rating": 4.7,
+        "available": false,
+        "weekly_off": "Wednesday"
+    },
+    {
+        "agent_id": "AGT008",
+        "employee_code": "HH0008",
+        "name": "Rahul Soni",
+        "designation": "Sales Manager",
+        "city": "Jodhpur",
+        "phone": "+91 9884564221",
+        "email": "rahul.soni@haveliandhouses.com",
+        "experience_years": 14,
+        "languages": [
+            "Gujarati",
+            "English",
+            "Hindi",
+            "Marwari"
+        ],
+        "specialization": "Apartments",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ042",
+                "project_name": "Ashiana Lake Square"
+            },
+            {
+                "project_id": "PROJ035",
+                "project_name": "Ashiana Central Heights"
+            }
+        ],
+        "rating": 4.9,
+        "available": true,
+        "weekly_off": "Tuesday"
+    },
+    {
+        "agent_id": "AGT009",
+        "employee_code": "HH0009",
+        "name": "Kavya Mehta",
+        "designation": "Property Consultant",
+        "city": "Kota",
+        "phone": "+91 9121052145",
+        "email": "kavya.mehta@haveliandhouses.com",
+        "experience_years": 5,
+        "languages": [
+            "Marwari",
+            "Gujarati"
+        ],
+        "specialization": "Luxury Homes",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ034",
+                "project_name": "Sunshine Green Greens"
+            },
+            {
+                "project_id": "PROJ010",
+                "project_name": "SilverStone Harmony Heights"
+            },
+            {
+                "project_id": "PROJ014",
+                "project_name": "SilverStone Sky Retreat"
+            },
+            {
+                "project_id": "PROJ043",
+                "project_name": "SilverStone Central Retreat"
+            }
+        ],
+        "rating": 4.7,
+        "available": true,
+        "weekly_off": "Wednesday"
+    },
+    {
+        "agent_id": "AGT010",
+        "employee_code": "HH0010",
+        "name": "Tanvi Agarwal",
+        "designation": "Property Consultant",
+        "city": "Jodhpur",
+        "phone": "+91 9302601578",
+        "email": "tanvi.agarwal@haveliandhouses.com",
+        "experience_years": 12,
+        "languages": [
+            "Gujarati",
+            "English"
+        ],
+        "specialization": "Investment Properties",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ029",
+                "project_name": "Arihant Golden Greens"
+            },
+            {
+                "project_id": "PROJ028",
+                "project_name": "Ashiana Harmony Residency"
+            },
+            {
+                "project_id": "PROJ054",
+                "project_name": "Arihant Sky Residency"
+            },
+            {
+                "project_id": "PROJ059",
+                "project_name": "Arihant Silver Heights"
+            }
+        ],
+        "rating": 4.9,
+        "available": false,
+        "weekly_off": "Monday"
+    },
+    {
+        "agent_id": "AGT011",
+        "employee_code": "HH0011",
+        "name": "Sakshi Gupta",
+        "designation": "Senior Property Consultant",
+        "city": "Jodhpur",
+        "phone": "+91 9794876038",
+        "email": "sakshi.gupta@haveliandhouses.com",
+        "experience_years": 1,
+        "languages": [
+            "Gujarati",
+            "English",
+            "Hindi",
+            "Marwari"
+        ],
+        "specialization": "Investment Properties",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ042",
+                "project_name": "Ashiana Lake Square"
+            },
+            {
+                "project_id": "PROJ028",
+                "project_name": "Ashiana Harmony Residency"
+            },
+            {
+                "project_id": "PROJ035",
+                "project_name": "Ashiana Central Heights"
+            },
+            {
+                "project_id": "PROJ020",
+                "project_name": "Arihant Signature Plaza"
+            }
+        ],
+        "rating": 4.8,
+        "available": true,
+        "weekly_off": "Tuesday"
+    },
+    {
+        "agent_id": "AGT012",
+        "employee_code": "HH0012",
+        "name": "Arjun Joshi",
+        "designation": "Property Consultant",
+        "city": "Ajmer",
+        "phone": "+91 9643088683",
+        "email": "arjun.joshi@haveliandhouses.com",
+        "experience_years": 1,
+        "languages": [
+            "Hindi",
+            "Marwari",
+            "Gujarati",
+            "English"
+        ],
+        "specialization": "Apartments",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ006",
+                "project_name": "Skyline Silver Tower"
+            },
+            {
+                "project_id": "PROJ005",
+                "project_name": "Blue Palm Square"
+            },
+            {
+                "project_id": "PROJ033",
+                "project_name": "Mahima Central Tower"
+            },
+            {
+                "project_id": "PROJ065",
+                "project_name": "Skyline Silver Villas"
+            },
+            {
+                "project_id": "PROJ039",
+                "project_name": "Blue Lake Residency"
+            }
+        ],
+        "rating": 4.5,
+        "available": false,
+        "weekly_off": "Tuesday"
+    },
+    {
+        "agent_id": "AGT013",
+        "employee_code": "HH0013",
+        "name": "Rahul Soni",
+        "designation": "Senior Property Consultant",
+        "city": "Jodhpur",
+        "phone": "+91 9661949941",
+        "email": "rahul.soni@haveliandhouses.com",
+        "experience_years": 5,
+        "languages": [
+            "Hindi",
+            "Marwari",
+            "English",
+            "Gujarati"
+        ],
+        "specialization": "Luxury Homes",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ040",
+                "project_name": "Arihant Royal Square"
+            },
+            {
+                "project_id": "PROJ035",
+                "project_name": "Ashiana Central Heights"
+            },
+            {
+                "project_id": "PROJ020",
+                "project_name": "Arihant Signature Plaza"
+            },
+            {
+                "project_id": "PROJ028",
+                "project_name": "Ashiana Harmony Residency"
+            },
+            {
+                "project_id": "PROJ042",
+                "project_name": "Ashiana Lake Square"
+            }
+        ],
+        "rating": 4.7,
+        "available": true,
+        "weekly_off": "Tuesday"
+    },
+    {
+        "agent_id": "AGT014",
+        "employee_code": "HH0014",
+        "name": "Ankit Kapoor",
+        "designation": "Relationship Manager",
+        "city": "Ajmer",
+        "phone": "+91 9817791563",
+        "email": "ankit.kapoor@haveliandhouses.com",
+        "experience_years": 15,
+        "languages": [
+            "Hindi",
+            "English",
+            "Marwari"
+        ],
+        "specialization": "Investment Properties",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ006",
+                "project_name": "Skyline Silver Tower"
+            },
+            {
+                "project_id": "PROJ023",
+                "project_name": "Blue Harmony County"
+            }
+        ],
+        "rating": 4.7,
+        "available": false,
+        "weekly_off": "Tuesday"
+    },
+    {
+        "agent_id": "AGT015",
+        "employee_code": "HH0015",
+        "name": "Manav Agarwal",
+        "designation": "Senior Property Consultant",
+        "city": "Ajmer",
+        "phone": "+91 9869818803",
+        "email": "manav.agarwal@haveliandhouses.com",
+        "experience_years": 8,
+        "languages": [
+            "Marwari",
+            "Gujarati",
+            "English"
+        ],
+        "specialization": "Villas",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ061",
+                "project_name": "Mahima Elite Oasis"
+            },
+            {
+                "project_id": "PROJ033",
+                "project_name": "Mahima Central Tower"
+            },
+            {
+                "project_id": "PROJ055",
+                "project_name": "Mahima Sky Tower"
+            },
+            {
+                "project_id": "PROJ044",
+                "project_name": "Blue Grand Residency"
+            }
+        ],
+        "rating": 4.9,
+        "available": true,
+        "weekly_off": "Monday"
+    },
+    {
+        "agent_id": "AGT016",
+        "employee_code": "HH0016",
+        "name": "Kavya Joshi",
+        "designation": "Property Consultant",
+        "city": "Udaipur",
+        "phone": "+91 9538593024",
+        "email": "kavya.joshi@haveliandhouses.com",
+        "experience_years": 4,
+        "languages": [
+            "Marwari",
+            "Gujarati",
+            "English",
+            "Hindi"
+        ],
+        "specialization": "Apartments",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ057",
+                "project_name": "Apex Lake Retreat"
+            },
+            {
+                "project_id": "PROJ051",
+                "project_name": "Royal Grand Tower"
+            },
+            {
+                "project_id": "PROJ048",
+                "project_name": "Royal Central Park"
+            },
+            {
+                "project_id": "PROJ013",
+                "project_name": "Royal Emerald Estate"
+            }
+        ],
+        "rating": 4.3,
+        "available": false,
+        "weekly_off": "Tuesday"
+    },
+    {
+        "agent_id": "AGT017",
+        "employee_code": "HH0017",
+        "name": "Neha Soni",
+        "designation": "Property Consultant",
+        "city": "Udaipur",
+        "phone": "+91 9967245327",
+        "email": "neha.soni@haveliandhouses.com",
+        "experience_years": 6,
+        "languages": [
+            "English",
+            "Gujarati",
+            "Marwari"
+        ],
+        "specialization": "Villas",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ048",
+                "project_name": "Royal Central Park"
+            },
+            {
+                "project_id": "PROJ069",
+                "project_name": "GreenField Urban Residency"
+            },
+            {
+                "project_id": "PROJ018",
+                "project_name": "Manglam Silver Square"
+            },
+            {
+                "project_id": "PROJ057",
+                "project_name": "Apex Lake Retreat"
+            }
+        ],
+        "rating": 4.4,
+        "available": false,
+        "weekly_off": "Thursday"
+    },
+    {
+        "agent_id": "AGT018",
+        "employee_code": "HH0018",
+        "name": "Aditi Jain",
+        "designation": "Property Consultant",
+        "city": "Jodhpur",
+        "phone": "+91 9618381012",
+        "email": "aditi.jain@haveliandhouses.com",
+        "experience_years": 8,
+        "languages": [
+            "Gujarati",
+            "English",
+            "Hindi"
+        ],
+        "specialization": "First Time Buyers",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ054",
+                "project_name": "Arihant Sky Residency"
+            },
+            {
+                "project_id": "PROJ029",
+                "project_name": "Arihant Golden Greens"
+            },
+            {
+                "project_id": "PROJ059",
+                "project_name": "Arihant Silver Heights"
+            }
+        ],
+        "rating": 4.3,
+        "available": false,
+        "weekly_off": "Thursday"
+    },
+    {
+        "agent_id": "AGT019",
+        "employee_code": "HH0019",
+        "name": "Ananya Patel",
+        "designation": "Sales Manager",
+        "city": "Ajmer",
+        "phone": "+91 9117429364",
+        "email": "ananya.patel@haveliandhouses.com",
+        "experience_years": 10,
+        "languages": [
+            "Gujarati",
+            "Hindi",
+            "Marwari",
+            "English"
+        ],
+        "specialization": "Investment Properties",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ065",
+                "project_name": "Skyline Silver Villas"
+            },
+            {
+                "project_id": "PROJ044",
+                "project_name": "Blue Grand Residency"
+            },
+            {
+                "project_id": "PROJ061",
+                "project_name": "Mahima Elite Oasis"
+            }
+        ],
+        "rating": 4.9,
+        "available": false,
+        "weekly_off": "Tuesday"
+    },
+    {
+        "agent_id": "AGT020",
+        "employee_code": "HH0020",
+        "name": "Manav Bansal",
+        "designation": "Property Consultant",
+        "city": "Udaipur",
+        "phone": "+91 9219197155",
+        "email": "manav.bansal@haveliandhouses.com",
+        "experience_years": 7,
+        "languages": [
+            "Marwari",
+            "English",
+            "Gujarati"
+        ],
+        "specialization": "Investment Properties",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ052",
+                "project_name": "Manglam Elite County"
+            },
+            {
+                "project_id": "PROJ018",
+                "project_name": "Manglam Silver Square"
+            },
+            {
+                "project_id": "PROJ069",
+                "project_name": "GreenField Urban Residency"
+            },
+            {
+                "project_id": "PROJ049",
+                "project_name": "Apex Grand Homes"
+            },
+            {
+                "project_id": "PROJ007",
+                "project_name": "Apex Palm Plaza"
+            }
+        ],
+        "rating": 4.7,
+        "available": true,
+        "weekly_off": "Wednesday"
+    },
+    {
+        "agent_id": "AGT021",
+        "employee_code": "HH0021",
+        "name": "Diya Sharma",
+        "designation": "Property Consultant",
+        "city": "Ajmer",
+        "phone": "+91 9243921319",
+        "email": "diya.sharma@haveliandhouses.com",
+        "experience_years": 12,
+        "languages": [
+            "Hindi",
+            "Gujarati"
+        ],
+        "specialization": "First Time Buyers",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ023",
+                "project_name": "Blue Harmony County"
+            },
+            {
+                "project_id": "PROJ065",
+                "project_name": "Skyline Silver Villas"
+            },
+            {
+                "project_id": "PROJ061",
+                "project_name": "Mahima Elite Oasis"
+            },
+            {
+                "project_id": "PROJ044",
+                "project_name": "Blue Grand Residency"
+            }
+        ],
+        "rating": 4.9,
+        "available": false,
+        "weekly_off": "Wednesday"
+    },
+    {
+        "agent_id": "AGT022",
+        "employee_code": "HH0022",
+        "name": "Manav Choudhary",
+        "designation": "Sales Manager",
+        "city": "Kota",
+        "phone": "+91 9825706760",
+        "email": "manav.choudhary@haveliandhouses.com",
+        "experience_years": 9,
+        "languages": [
+            "Hindi",
+            "Marwari"
+        ],
+        "specialization": "Villas",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ067",
+                "project_name": "Sunshine Silver Enclave"
+            },
+            {
+                "project_id": "PROJ038",
+                "project_name": "SilverStone Imperial Retreat"
+            },
+            {
+                "project_id": "PROJ022",
+                "project_name": "Sunshine Green County"
+            },
+            {
+                "project_id": "PROJ034",
+                "project_name": "Sunshine Green Greens"
+            }
+        ],
+        "rating": 4.8,
+        "available": false,
+        "weekly_off": "Thursday"
+    },
+    {
+        "agent_id": "AGT023",
+        "employee_code": "HH0023",
+        "name": "Diya Bansal",
+        "designation": "Property Consultant",
+        "city": "Jodhpur",
+        "phone": "+91 9971797097",
+        "email": "diya.bansal@haveliandhouses.com",
+        "experience_years": 15,
+        "languages": [
+            "Gujarati",
+            "English"
+        ],
+        "specialization": "Villas",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ020",
+                "project_name": "Arihant Signature Plaza"
+            },
+            {
+                "project_id": "PROJ054",
+                "project_name": "Arihant Sky Residency"
+            }
+        ],
+        "rating": 4.7,
+        "available": true,
+        "weekly_off": "Monday"
+    },
+    {
+        "agent_id": "AGT024",
+        "employee_code": "HH0024",
+        "name": "Pooja Mathur",
+        "designation": "Sales Manager",
+        "city": "Jodhpur",
+        "phone": "+91 9893424646",
+        "email": "pooja.mathur@haveliandhouses.com",
+        "experience_years": 13,
+        "languages": [
+            "Marwari",
+            "Hindi",
+            "English",
+            "Gujarati"
+        ],
+        "specialization": "Premium Projects",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ054",
+                "project_name": "Arihant Sky Residency"
+            },
+            {
+                "project_id": "PROJ059",
+                "project_name": "Arihant Silver Heights"
+            },
+            {
+                "project_id": "PROJ029",
+                "project_name": "Arihant Golden Greens"
+            },
+            {
+                "project_id": "PROJ040",
+                "project_name": "Arihant Royal Square"
+            },
+            {
+                "project_id": "PROJ035",
+                "project_name": "Ashiana Central Heights"
+            }
+        ],
+        "rating": 4.8,
+        "available": true,
+        "weekly_off": "Thursday"
+    },
+    {
+        "agent_id": "AGT025",
+        "employee_code": "HH0025",
+        "name": "Shruti Mehta",
+        "designation": "Senior Property Consultant",
+        "city": "Kota",
+        "phone": "+91 9894713688",
+        "email": "shruti.mehta@haveliandhouses.com",
+        "experience_years": 6,
+        "languages": [
+            "Hindi",
+            "Marwari",
+            "Gujarati",
+            "English"
+        ],
+        "specialization": "Premium Projects",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ022",
+                "project_name": "Sunshine Green County"
+            },
+            {
+                "project_id": "PROJ001",
+                "project_name": "SilverStone Harmony Villas"
+            },
+            {
+                "project_id": "PROJ038",
+                "project_name": "SilverStone Imperial Retreat"
+            }
+        ],
+        "rating": 4.8,
+        "available": true,
+        "weekly_off": "Monday"
+    },
+    {
+        "agent_id": "AGT026",
+        "employee_code": "HH0026",
+        "name": "Siddharth Verma",
+        "designation": "Relationship Manager",
+        "city": "Ajmer",
+        "phone": "+91 9357058626",
+        "email": "siddharth.verma@haveliandhouses.com",
+        "experience_years": 3,
+        "languages": [
+            "Gujarati",
+            "English",
+            "Marwari"
+        ],
+        "specialization": "Apartments",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ061",
+                "project_name": "Mahima Elite Oasis"
+            },
+            {
+                "project_id": "PROJ044",
+                "project_name": "Blue Grand Residency"
+            },
+            {
+                "project_id": "PROJ068",
+                "project_name": "Mahima Grand Estate"
+            }
+        ],
+        "rating": 4.3,
+        "available": true,
+        "weekly_off": "Wednesday"
+    },
+    {
+        "agent_id": "AGT027",
+        "employee_code": "HH0027",
+        "name": "Aryan Mathur",
+        "designation": "Senior Property Consultant",
+        "city": "Ajmer",
+        "phone": "+91 9119870488",
+        "email": "aryan.mathur@haveliandhouses.com",
+        "experience_years": 14,
+        "languages": [
+            "Gujarati",
+            "Marwari"
+        ],
+        "specialization": "Villas",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ068",
+                "project_name": "Mahima Grand Estate"
+            },
+            {
+                "project_id": "PROJ039",
+                "project_name": "Blue Lake Residency"
+            },
+            {
+                "project_id": "PROJ033",
+                "project_name": "Mahima Central Tower"
+            }
+        ],
+        "rating": 4.3,
+        "available": true,
+        "weekly_off": "Thursday"
+    },
+    {
+        "agent_id": "AGT028",
+        "employee_code": "HH0028",
+        "name": "Kabir Jain",
+        "designation": "Senior Property Consultant",
+        "city": "Ajmer",
+        "phone": "+91 9152098951",
+        "email": "kabir.jain@haveliandhouses.com",
+        "experience_years": 2,
+        "languages": [
+            "Gujarati",
+            "English",
+            "Marwari",
+            "Hindi"
+        ],
+        "specialization": "Premium Projects",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ039",
+                "project_name": "Blue Lake Residency"
+            },
+            {
+                "project_id": "PROJ065",
+                "project_name": "Skyline Silver Villas"
+            },
+            {
+                "project_id": "PROJ068",
+                "project_name": "Mahima Grand Estate"
+            }
+        ],
+        "rating": 4.5,
+        "available": true,
+        "weekly_off": "Monday"
+    },
+    {
+        "agent_id": "AGT029",
+        "employee_code": "HH0029",
+        "name": "Simran Singh",
+        "designation": "Senior Property Consultant",
+        "city": "Jodhpur",
+        "phone": "+91 9659690681",
+        "email": "simran.singh@haveliandhouses.com",
+        "experience_years": 2,
+        "languages": [
+            "Marwari",
+            "English",
+            "Hindi",
+            "Gujarati"
+        ],
+        "specialization": "Investment Properties",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ020",
+                "project_name": "Arihant Signature Plaza"
+            },
+            {
+                "project_id": "PROJ054",
+                "project_name": "Arihant Sky Residency"
+            },
+            {
+                "project_id": "PROJ042",
+                "project_name": "Ashiana Lake Square"
+            }
+        ],
+        "rating": 4.5,
+        "available": true,
+        "weekly_off": "Tuesday"
+    },
+    {
+        "agent_id": "AGT030",
+        "employee_code": "HH0030",
+        "name": "Pooja Agarwal",
+        "designation": "Senior Property Consultant",
+        "city": "Jaipur",
+        "phone": "+91 9426161720",
+        "email": "pooja.agarwal@haveliandhouses.com",
+        "experience_years": 13,
+        "languages": [
+            "Marwari",
+            "Hindi",
+            "English"
+        ],
+        "specialization": "Villas",
+        "assigned_projects": [
+            {
+                "project_id": "PROJ016",
+                "project_name": "Mahima Central Residency"
+            },
+            {
+                "project_id": "PROJ046",
+                "project_name": "UrbanNest Harmony Greens"
+            }
+        ],
+        "rating": 4.3,
+        "available": false,
+        "weekly_off": "Wednesday"
+    }
+]

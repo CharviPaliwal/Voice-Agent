@@ -1,0 +1,249 @@
+[
+    {
+        "builder_id": "BLD001",
+        "name": "Mahima Group",
+        "experience_years": 29,
+        "headquarters": "Jaipur",
+        "cities": [
+            "Jaipur",
+            "Ajmer"
+        ],
+        "completed_projects": 89,
+        "ongoing_projects": 11,
+        "total_properties": 0,
+        "rating": 4.7,
+        "speciality": "Luxury Apartments",
+        "rera_registered": true,
+        "website": "https://www.mahimagroup.com"
+    },
+    {
+        "builder_id": "BLD002",
+        "name": "Ashiana Housing",
+        "experience_years": 31,
+        "headquarters": "Jaipur",
+        "cities": [
+            "Jaipur",
+            "Jodhpur"
+        ],
+        "completed_projects": 41,
+        "ongoing_projects": 9,
+        "total_properties": 0,
+        "rating": 4.2,
+        "speciality": "Residential Apartments",
+        "rera_registered": true,
+        "website": "https://www.ashianahousing.com"
+    },
+    {
+        "builder_id": "BLD003",
+        "name": "Manglam Group",
+        "experience_years": 38,
+        "headquarters": "Jaipur",
+        "cities": [
+            "Jaipur",
+            "Udaipur"
+        ],
+        "completed_projects": 59,
+        "ongoing_projects": 8,
+        "total_properties": 0,
+        "rating": 4.6,
+        "speciality": "Premium Housing",
+        "rera_registered": true,
+        "website": "https://www.manglamgroup.com"
+    },
+    {
+        "builder_id": "BLD004",
+        "name": "Unique Dream Builders",
+        "experience_years": 11,
+        "headquarters": "Jaipur",
+        "cities": [
+            "Jaipur"
+        ],
+        "completed_projects": 27,
+        "ongoing_projects": 7,
+        "total_properties": 0,
+        "rating": 4.0,
+        "speciality": "Affordable Housing",
+        "rera_registered": true,
+        "website": "https://www.uniquedreambuilders.com"
+    },
+    {
+        "builder_id": "BLD005",
+        "name": "Arihant Builders",
+        "experience_years": 18,
+        "headquarters": "Jodhpur",
+        "cities": [
+            "Jodhpur"
+        ],
+        "completed_projects": 77,
+        "ongoing_projects": 18,
+        "total_properties": 0,
+        "rating": 4.7,
+        "speciality": "Residential Projects",
+        "rera_registered": true,
+        "website": "https://www.arihantbuilders.com"
+    },
+    {
+        "builder_id": "BLD006",
+        "name": "Vatika Group",
+        "experience_years": 12,
+        "headquarters": "Jaipur",
+        "cities": [
+            "Jaipur",
+            "Kota"
+        ],
+        "completed_projects": 95,
+        "ongoing_projects": 3,
+        "total_properties": 0,
+        "rating": 4.7,
+        "speciality": "Integrated Townships",
+        "rera_registered": true,
+        "website": "https://www.vatikagroup.com"
+    },
+    {
+        "builder_id": "BLD007",
+        "name": "Apex Buildcon",
+        "experience_years": 33,
+        "headquarters": "Udaipur",
+        "cities": [
+            "Udaipur"
+        ],
+        "completed_projects": 119,
+        "ongoing_projects": 19,
+        "total_properties": 0,
+        "rating": 4.8,
+        "speciality": "Luxury Villas",
+        "rera_registered": true,
+        "website": "https://www.apexbuildcon.com"
+    },
+    {
+        "builder_id": "BLD008",
+        "name": "Sunshine Developers",
+        "experience_years": 11,
+        "headquarters": "Jaipur",
+        "cities": [
+            "Jaipur",
+            "Kota"
+        ],
+        "completed_projects": 99,
+        "ongoing_projects": 11,
+        "total_properties": 0,
+        "rating": 4.5,
+        "speciality": "Modern Apartments",
+        "rera_registered": true,
+        "website": "https://www.sunshinedevelopers.com"
+    },
+    {
+        "builder_id": "BLD009",
+        "name": "Skyline Infra",
+        "experience_years": 30,
+        "headquarters": "Jaipur",
+        "cities": [
+            "Jaipur",
+            "Ajmer"
+        ],
+        "completed_projects": 86,
+        "ongoing_projects": 15,
+        "total_properties": 0,
+        "rating": 4.7,
+        "speciality": "High Rise Towers",
+        "rera_registered": true,
+        "website": "https://www.skylineinfra.com"
+    },
+    {
+        "builder_id": "BLD010",
+        "name": "Royal Homes",
+        "experience_years": 19,
+        "headquarters": "Udaipur",
+        "cities": [
+            "Udaipur"
+        ],
+        "completed_projects": 32,
+        "ongoing_projects": 17,
+        "total_properties": 0,
+        "rating": 4.2,
+        "speciality": "Luxury Homes",
+        "rera_registered": true,
+        "website": "https://www.royalhomes.com"
+    },
+    {
+        "builder_id": "BLD011",
+        "name": "UrbanNest Developers",
+        "experience_years": 24,
+        "headquarters": "Jaipur",
+        "cities": [
+            "Jaipur"
+        ],
+        "completed_projects": 89,
+        "ongoing_projects": 6,
+        "total_properties": 0,
+        "rating": 4.4,
+        "speciality": "Smart Homes",
+        "rera_registered": true,
+        "website": "https://www.urbannestdevelopers.com"
+    },
+    {
+        "builder_id": "BLD012",
+        "name": "SilverStone Realty",
+        "experience_years": 34,
+        "headquarters": "Kota",
+        "cities": [
+            "Kota"
+        ],
+        "completed_projects": 77,
+        "ongoing_projects": 14,
+        "total_properties": 0,
+        "rating": 4.7,
+        "speciality": "Affordable Housing",
+        "rera_registered": true,
+        "website": "https://www.silverstonerealty.com"
+    },
+    {
+        "builder_id": "BLD013",
+        "name": "GreenField Projects",
+        "experience_years": 23,
+        "headquarters": "Jaipur",
+        "cities": [
+            "Jaipur",
+            "Udaipur"
+        ],
+        "completed_projects": 109,
+        "ongoing_projects": 9,
+        "total_properties": 0,
+        "rating": 4.2,
+        "speciality": "Eco Friendly Communities",
+        "rera_registered": true,
+        "website": "https://www.greenfieldprojects.com"
+    },
+    {
+        "builder_id": "BLD014",
+        "name": "Elite Spaces",
+        "experience_years": 17,
+        "headquarters": "Jaipur",
+        "cities": [
+            "Jaipur"
+        ],
+        "completed_projects": 106,
+        "ongoing_projects": 12,
+        "total_properties": 0,
+        "rating": 4.5,
+        "speciality": "Luxury Penthouses",
+        "rera_registered": true,
+        "website": "https://www.elitespaces.com"
+    },
+    {
+        "builder_id": "BLD015",
+        "name": "Blue Horizon Realty",
+        "experience_years": 15,
+        "headquarters": "Ajmer",
+        "cities": [
+            "Ajmer"
+        ],
+        "completed_projects": 51,
+        "ongoing_projects": 18,
+        "total_properties": 0,
+        "rating": 4.7,
+        "speciality": "Premium Villas",
+        "rera_registered": true,
+        "website": "https://www.bluehorizonrealty.com"
+    }
+]

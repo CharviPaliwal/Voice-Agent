@@ -1,0 +1,206 @@
+[
+    {
+        "amenity_id": "AMN001",
+        "name": "24x7 Security",
+        "category": "Security",
+        "description": "24x7 Security facility available for residents."
+    },
+    {
+        "amenity_id": "AMN002",
+        "name": "CCTV Surveillance",
+        "category": "Security",
+        "description": "CCTV Surveillance facility available for residents."
+    },
+    {
+        "amenity_id": "AMN003",
+        "name": "Video Door Phone",
+        "category": "Security",
+        "description": "Video Door Phone facility available for residents."
+    },
+    {
+        "amenity_id": "AMN004",
+        "name": "Fire Safety System",
+        "category": "Security",
+        "description": "Fire Safety System facility available for residents."
+    },
+    {
+        "amenity_id": "AMN005",
+        "name": "Intercom",
+        "category": "Security",
+        "description": "Intercom facility available for residents."
+    },
+    {
+        "amenity_id": "AMN006",
+        "name": "Gym",
+        "category": "Fitness",
+        "description": "Gym facility available for residents."
+    },
+    {
+        "amenity_id": "AMN007",
+        "name": "Yoga Deck",
+        "category": "Fitness",
+        "description": "Yoga Deck facility available for residents."
+    },
+    {
+        "amenity_id": "AMN008",
+        "name": "Swimming Pool",
+        "category": "Fitness",
+        "description": "Swimming Pool facility available for residents."
+    },
+    {
+        "amenity_id": "AMN009",
+        "name": "Jogging Track",
+        "category": "Fitness",
+        "description": "Jogging Track facility available for residents."
+    },
+    {
+        "amenity_id": "AMN010",
+        "name": "Cycling Track",
+        "category": "Fitness",
+        "description": "Cycling Track facility available for residents."
+    },
+    {
+        "amenity_id": "AMN011",
+        "name": "Tennis Court",
+        "category": "Sports",
+        "description": "Tennis Court facility available for residents."
+    },
+    {
+        "amenity_id": "AMN012",
+        "name": "Badminton Court",
+        "category": "Sports",
+        "description": "Badminton Court facility available for residents."
+    },
+    {
+        "amenity_id": "AMN013",
+        "name": "Basketball Court",
+        "category": "Sports",
+        "description": "Basketball Court facility available for residents."
+    },
+    {
+        "amenity_id": "AMN014",
+        "name": "Cricket Practice Net",
+        "category": "Sports",
+        "description": "Cricket Practice Net facility available for residents."
+    },
+    {
+        "amenity_id": "AMN015",
+        "name": "Indoor Games",
+        "category": "Sports",
+        "description": "Indoor Games facility available for residents."
+    },
+    {
+        "amenity_id": "AMN016",
+        "name": "Kids Play Area",
+        "category": "Children",
+        "description": "Kids Play Area facility available for residents."
+    },
+    {
+        "amenity_id": "AMN017",
+        "name": "Day Care",
+        "category": "Children",
+        "description": "Day Care facility available for residents."
+    },
+    {
+        "amenity_id": "AMN018",
+        "name": "Sand Pit",
+        "category": "Children",
+        "description": "Sand Pit facility available for residents."
+    },
+    {
+        "amenity_id": "AMN019",
+        "name": "Activity Zone",
+        "category": "Children",
+        "description": "Activity Zone facility available for residents."
+    },
+    {
+        "amenity_id": "AMN020",
+        "name": "Clubhouse",
+        "category": "Lifestyle",
+        "description": "Clubhouse facility available for residents."
+    },
+    {
+        "amenity_id": "AMN021",
+        "name": "Mini Theatre",
+        "category": "Lifestyle",
+        "description": "Mini Theatre facility available for residents."
+    },
+    {
+        "amenity_id": "AMN022",
+        "name": "Banquet Hall",
+        "category": "Lifestyle",
+        "description": "Banquet Hall facility available for residents."
+    },
+    {
+        "amenity_id": "AMN023",
+        "name": "Library",
+        "category": "Lifestyle",
+        "description": "Library facility available for residents."
+    },
+    {
+        "amenity_id": "AMN024",
+        "name": "Cafe",
+        "category": "Lifestyle",
+        "description": "Cafe facility available for residents."
+    },
+    {
+        "amenity_id": "AMN025",
+        "name": "Landscaped Garden",
+        "category": "Green",
+        "description": "Landscaped Garden facility available for residents."
+    },
+    {
+        "amenity_id": "AMN026",
+        "name": "Rainwater Harvesting",
+        "category": "Green",
+        "description": "Rainwater Harvesting facility available for residents."
+    },
+    {
+        "amenity_id": "AMN027",
+        "name": "Solar Lighting",
+        "category": "Green",
+        "description": "Solar Lighting facility available for residents."
+    },
+    {
+        "amenity_id": "AMN028",
+        "name": "Organic Garden",
+        "category": "Green",
+        "description": "Organic Garden facility available for residents."
+    },
+    {
+        "amenity_id": "AMN029",
+        "name": "Open Green Spaces",
+        "category": "Green",
+        "description": "Open Green Spaces facility available for residents."
+    },
+    {
+        "amenity_id": "AMN030",
+        "name": "Covered Parking",
+        "category": "Convenience",
+        "description": "Covered Parking facility available for residents."
+    },
+    {
+        "amenity_id": "AMN031",
+        "name": "EV Charging",
+        "category": "Convenience",
+        "description": "EV Charging facility available for residents."
+    },
+    {
+        "amenity_id": "AMN032",
+        "name": "Visitor Parking",
+        "category": "Convenience",
+        "description": "Visitor Parking facility available for residents."
+    },
+    {
+        "amenity_id": "AMN033",
+        "name": "High Speed Lift",
+        "category": "Convenience",
+        "description": "High Speed Lift facility available for residents."
+    },
+    {
+        "amenity_id": "AMN034",
+        "name": "Power Backup",
+        "category": "Convenience",
+        "description": "Power Backup facility available for residents."
+    }
+]

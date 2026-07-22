@@ -1,0 +1,98 @@
+[
+    {
+        "bank_id": "BNK001",
+        "bank_name": "State Bank of India",
+        "short_name": "SBI",
+        "home_loan_interest": 8.73,
+        "maximum_tenure_years": 30,
+        "maximum_ltv_percent": 80,
+        "processing_fee_percent": 0.61,
+        "prepayment_allowed": true,
+        "balance_transfer": true,
+        "customer_rating": 4.6
+    },
+    {
+        "bank_id": "BNK002",
+        "bank_name": "HDFC Bank",
+        "short_name": "HDFC",
+        "home_loan_interest": 9.07,
+        "maximum_tenure_years": 30,
+        "maximum_ltv_percent": 90,
+        "processing_fee_percent": 0.67,
+        "prepayment_allowed": true,
+        "balance_transfer": true,
+        "customer_rating": 4.6
+    },
+    {
+        "bank_id": "BNK003",
+        "bank_name": "ICICI Bank",
+        "short_name": "ICICI",
+        "home_loan_interest": 8.6,
+        "maximum_tenure_years": 30,
+        "maximum_ltv_percent": 90,
+        "processing_fee_percent": 0.79,
+        "prepayment_allowed": true,
+        "balance_transfer": true,
+        "customer_rating": 4.2
+    },
+    {
+        "bank_id": "BNK004",
+        "bank_name": "Axis Bank",
+        "short_name": "Axis",
+        "home_loan_interest": 9.09,
+        "maximum_tenure_years": 30,
+        "maximum_ltv_percent": 80,
+        "processing_fee_percent": 0.34,
+        "prepayment_allowed": true,
+        "balance_transfer": false,
+        "customer_rating": 4.1
+    },
+    {
+        "bank_id": "BNK005",
+        "bank_name": "Punjab National Bank",
+        "short_name": "PNB",
+        "home_loan_interest": 9.03,
+        "maximum_tenure_years": 30,
+        "maximum_ltv_percent": 85,
+        "processing_fee_percent": 0.82,
+        "prepayment_allowed": true,
+        "balance_transfer": true,
+        "customer_rating": 4.4
+    },
+    {
+        "bank_id": "BNK006",
+        "bank_name": "Bank of Baroda",
+        "short_name": "BOB",
+        "home_loan_interest": 8.78,
+        "maximum_tenure_years": 30,
+        "maximum_ltv_percent": 85,
+        "processing_fee_percent": 0.41,
+        "prepayment_allowed": true,
+        "balance_transfer": true,
+        "customer_rating": 4.2
+    },
+    {
+        "bank_id": "BNK007",
+        "bank_name": "Kotak Mahindra Bank",
+        "short_name": "Kotak",
+        "home_loan_interest": 9.01,
+        "maximum_tenure_years": 25,
+        "maximum_ltv_percent": 80,
+        "processing_fee_percent": 0.53,
+        "prepayment_allowed": true,
+        "balance_transfer": true,
+        "customer_rating": 4.6
+    },
+    {
+        "bank_id": "BNK008",
+        "bank_name": "Canara Bank",
+        "short_name": "Canara",
+        "home_loan_interest": 8.72,
+        "maximum_tenure_years": 30,
+        "maximum_ltv_percent": 85,
+        "processing_fee_percent": 0.5,
+        "prepayment_allowed": true,
+        "balance_transfer": false,
+        "customer_rating": 4.6
+    }
+]
