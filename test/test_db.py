@@ -2,7 +2,7 @@ import asyncio
 
 from sqlalchemy import text
 
-from database.session import engine
+from backend.database.session import engine
 
 
 async def test_connection():

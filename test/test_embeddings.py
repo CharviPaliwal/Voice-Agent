@@ -1,4 +1,4 @@
-from services.rag.embeddings import get_embedding
+from backend.services.rag.embeddings import get_embedding
 
 embedding = get_embedding("3 BHK apartment in Jaipur")
 

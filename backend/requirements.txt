@@ -1,0 +1,37 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+
+# AI
+openai
+elevenlabs
+deepgram-sdk
+
+# Telephony
+twilio
+
+# HTTP
+requests
+httpx
+
+# Validation
+pydantic
+pydantic-settings
+
+# Database
+sqlalchemy>=2.0
+asyncpg
+alembic
+psycopg2-binary
+
+# Utilities
+python-multipart
+passlib[bcrypt]
+python-jose[cryptography]
+
+# Optional
+orjson
+
+greenlet>=3.1
+email-validator
+chromadb

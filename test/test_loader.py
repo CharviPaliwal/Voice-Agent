@@ -1,4 +1,4 @@
-from services.rag.loader import load_json_documents
+from backend.services.rag.loader import load_json_documents
 
 docs = load_json_documents()
 

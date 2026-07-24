@@ -1,5 +1,5 @@
-from services.llm import ask_llm
-from services.tts import text_to_speech
+from backend.services.llm import ask_llm
+from backend.services.tts import text_to_speech
 
 user_message = "I'm looking for a 3 BHK apartment in Jaipur under 80 lakh."
 

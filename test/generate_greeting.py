@@ -1,4 +1,4 @@
-from services.tts import ElevenLabsTTS
+from backend.services.tts import ElevenLabsTTS
 
 tts = ElevenLabsTTS()
 

@@ -1,5 +1,5 @@
-from services.agent import SarahAgent
-from services.memory import ConversationMemory
+from backend.services.agent import SarahAgent
+from backend.services.memory import ConversationMemory
 
 agent = SarahAgent()
 

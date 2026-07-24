@@ -1,0 +1,79 @@
+from datetime import datetime
+
+from sqlalchemy import select
+from sqlalchemy.ext.asyncio import AsyncSession
+
+from backend.models.call_session import CallSession
+
+
+async def create_call_session(
+    db: AsyncSession,
+    lead_id,
+    call_sid: str,
+):
+    """
+    Create a new call session when an outbound call starts.
+    """
+
+    session = CallSession(
+        lead_id=lead_id,
+        twilio_call_sid=call_sid,
+        status="initiated",
+    )
+
+    db.add(session)
+    await db.commit()
+    await db.refresh(session)
+
+    return session
+
+
+async def get_call_session_by_sid(
+    db: AsyncSession,
+    call_sid: str,
+):
+    """
+    Retrieve a call session using the Twilio Call SID.
+    """
+
+    result = await db.execute(
+        select(CallSession).where(
+            CallSession.twilio_call_sid == call_sid
+        )
+    )
+
+    return result.scalar_one_or_none()
+
+
+async def update_call_status(
+    db: AsyncSession,
+    call_sid: str,
+    status: str,
+    duration: int | None = None,
+):
+    """
+    Update the call status and duration.
+
+    If the call has completed, also set the end time.
+    """
+
+    session = await get_call_session_by_sid(
+        db,
+        call_sid,
+    )
+
+    if session is None:
+        return None
+
+    session.status = status
+
+    if duration is not None:
+        session.duration = duration
+
+    if status.lower() == "completed":
+        session.ended_at = datetime.utcnow()
+
+    await db.commit()
+    await db.refresh(session)
+
+    return session

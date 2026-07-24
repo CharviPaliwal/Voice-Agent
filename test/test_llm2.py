@@ -1,4 +1,4 @@
-from services.llm import OpenRouterLLM
+from backend.services.llm import OpenRouterLLM
 
 llm = OpenRouterLLM()
 

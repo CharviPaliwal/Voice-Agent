@@ -1,5 +1,5 @@
-from services.rag.loader import load_json_documents
-from services.rag.chunker import create_chunks
+from backend.services.rag.loader import load_json_documents
+from backend.services.rag.chunker import create_chunks
 
 docs = load_json_documents()
 

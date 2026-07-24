@@ -1,4 +1,4 @@
-from services.orchestrator import VoiceOrchestrator
+from backend.services.orchestrator import VoiceOrchestrator
 
 orchestrator = VoiceOrchestrator()
 
