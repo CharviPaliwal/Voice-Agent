@@ -1,4 +1,4 @@
-from services.rag.retriever import retrieve
+from backend.services.rag.retriever import retrieve
 
 results = retrieve("3 BHK apartment in Jaipur under 80 lakh")
 

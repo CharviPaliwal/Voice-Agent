@@ -1,9 +1,9 @@
-from elevenlabs.client import ElevenLabs
-from config import ELEVENLABS_API_KEY
+"""Sarvam speakers are configured directly with SARVAM_TTS_SPEAKER.
 
-client = ElevenLabs(api_key=ELEVENLABS_API_KEY)
+See Sarvam's current TTS documentation for the model-specific supported speakers.
+"""
 
-voices = client.voices.get_all()
+from backend.config import SARVAM_TTS_MODEL, SARVAM_TTS_SPEAKER
 
-for voice in voices.voices:
-    print(f"{voice.name} -> {voice.voice_id}")
+print(f"Sarvam TTS model: {SARVAM_TTS_MODEL}")
+print(f"Configured speaker: {SARVAM_TTS_SPEAKER}")

@@ -1,7 +1,7 @@
-from services.agent import SarahAgent
-from services.memory import ConversationMemory
+from backend.services.agent import BateyAgent
+from backend.services.memory import ConversationMemory
 
-agent = SarahAgent()
+agent = BateyAgent()
 
 memory = ConversationMemory()
 
@@ -10,5 +10,5 @@ reply = agent.chat(
     memory,
 )
 
-print("\nSarah:\n")
+print("\nBatey:\n")
 print(reply)

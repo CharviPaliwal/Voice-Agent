@@ -1,5 +1,5 @@
 from deepgram import DeepgramClient
-from config import DEEPGRAM_API_KEY
+from backend.config import DEEPGRAM_API_KEY
 
 client = DeepgramClient(api_key=DEEPGRAM_API_KEY)
 

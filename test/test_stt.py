@@ -1,4 +1,4 @@
-from services.stt import speech_to_text
+from backend.services.stt import speech_to_text
 
 text = speech_to_text("output.mp3")
 

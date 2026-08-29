@@ -1,6 +1,6 @@
-from services.tts import ElevenLabsTTS
+from backend.services.tts import get_tts_provider
 
-tts = ElevenLabsTTS()
+tts = get_tts_provider()
 
 tts.synthesize(
     "Hello! Welcome to Haveli and Houses. How can I help you today?",

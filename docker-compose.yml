@@ -1,23 +1,55 @@
-
-
 services:
   postgres:
     image: postgres:16
-
     container_name: sarah-postgres
-
     restart: unless-stopped
 
     environment:
+      POSTGRES_DB: sarah_ai
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: postgres
-      POSTGRES_DB: sarah_crm
 
     ports:
       - "5432:5432"
 
     volumes:
       - postgres_data:/var/lib/postgresql/data
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+
+    container_name: sarah-backend
+
+    restart: unless-stopped
+
+    env_file:
+      - .env
+
+    ports:
+      - "8000:8000"
+
+    depends_on:
+      - postgres
+
+    volumes:
+      - ./backend/chroma_db:/app/backend/chroma_db
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+
+    container_name: sarah-frontend
+
+    restart: unless-stopped
+
+    ports:
+      - "3000:80"
+
+    depends_on:
+      - backend
 
 volumes:
   postgres_data:

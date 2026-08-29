@@ -1,0 +1,21 @@
+import { useState } from "react";
+import { CalendarCheck, FileCheck2, Handshake, Home, MessageSquareText, PhoneCall, ReceiptText, X } from "lucide-react";
+import { useStartCall } from "@/hooks/useStartCall";
+
+const reasons = [
+  { label: "New Lead Introduction", icon: PhoneCall }, { label: "Follow-up Call", icon: MessageSquareText },
+  { label: "Appointment Confirmation", icon: CalendarCheck }, { label: "Appointment Scheduling", icon: CalendarCheck },
+  { label: "Property Recommendation", icon: Home }, { label: "Document Verification", icon: FileCheck2 },
+  { label: "Payment Reminder", icon: ReceiptText }, { label: "Custom Reason", icon: Handshake },
+];
+
+export default function CallPurposeDialog({ leadId, leadName, open, onClose, onStarted }: { leadId: string; leadName?: string; open: boolean; onClose: () => void; onStarted?: () => void }) {
+  const startCall = useStartCall();
+  const [purpose, setPurpose] = useState("New Lead Introduction");
+  const [customPurpose, setCustomPurpose] = useState("");
+  if (!open) return null;
+  const selectedPurpose = purpose === "Custom Reason" ? customPurpose.trim() || "Custom Reason" : purpose;
+  const beginCall = async () => { try { await startCall.mutateAsync(leadId); onStarted?.(); onClose(); } catch (error) { console.error(error); } };
+
+  return <div className="fixed inset-0 z-[70] flex items-center justify-center bg-slate-950/35 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="call-purpose-title"><div className="w-full max-w-2xl overflow-hidden rounded-2xl bg-white shadow-2xl shadow-slate-950/20"><header className="flex items-start justify-between border-b border-slate-100 px-5 py-5 sm:px-7"><div><span className="inline-flex size-10 items-center justify-center rounded-xl bg-blue-50 text-blue-700"><PhoneCall size={19} /></span><h2 id="call-purpose-title" className="mt-3 text-xl font-semibold tracking-tight text-slate-900">Prepare AI call</h2><p className="mt-1 text-sm text-slate-500">Choose a purpose before calling {leadName || "this lead"}.</p></div><button onClick={onClose} className="focus-ring inline-flex size-9 items-center justify-center rounded-lg text-slate-400 hover:bg-slate-100 hover:text-slate-700" aria-label="Close call dialog"><X size={18} /></button></header><div className="px-5 py-5 sm:px-7"><p className="text-xs font-semibold uppercase tracking-wider text-slate-400">What is the purpose of this call?</p><div className="mt-3 grid gap-2 sm:grid-cols-2">{reasons.map((reason) => { const Icon = reason.icon; const selected = purpose === reason.label; return <button key={reason.label} onClick={() => setPurpose(reason.label)} className={`focus-ring flex items-center gap-3 rounded-xl border p-3 text-left text-sm font-medium transition ${selected ? "border-blue-300 bg-blue-50 text-blue-800 shadow-sm" : "border-slate-200 text-slate-600 hover:border-blue-200 hover:bg-slate-50"}`} aria-pressed={selected}><span className={`grid size-8 place-items-center rounded-lg ${selected ? "bg-white text-blue-700" : "bg-slate-100 text-slate-500"}`}><Icon size={16} /></span>{reason.label}</button>; })}</div>{purpose === "Custom Reason" && <textarea value={customPurpose} onChange={(event) => setCustomPurpose(event.target.value)} placeholder="Describe the call objective" className="focus-ring mt-3 h-24 w-full rounded-xl border border-slate-200 p-3 text-sm outline-none transition focus:border-blue-300" />}</div><footer className="flex flex-col-reverse gap-2 border-t border-slate-100 bg-slate-50/70 px-5 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-7"><p className="text-xs text-slate-500">Selected: <span className="font-semibold text-slate-700">{selectedPurpose}</span></p><div className="flex gap-2"><button onClick={onClose} className="focus-ring h-10 rounded-xl border border-slate-200 bg-white px-4 text-sm font-semibold text-slate-700 hover:bg-slate-50">Cancel</button><button onClick={beginCall} disabled={startCall.isPending} className="focus-ring inline-flex h-10 items-center gap-2 rounded-xl bg-[#1e3a5f] px-4 text-sm font-semibold text-white shadow-sm shadow-blue-950/20 transition hover:bg-[#163253] disabled:opacity-50"><PhoneCall size={16} />{startCall.isPending ? "Starting call…" : "Start AI call"}</button></div></footer></div></div>;
+}

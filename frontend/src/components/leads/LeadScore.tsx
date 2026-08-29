@@ -1,0 +1,11 @@
+import { ChevronDown, Sparkles } from "lucide-react";
+import { cn } from "@/lib/utils";
+import { leadScoreLabel, scoreTone } from "@/lib/lead-utils";
+
+export default function LeadScore({ score, expanded = false, onToggle, compact = false }: { score: number; expanded?: boolean; onToggle?: () => void; compact?: boolean }) {
+  const circumference = 2 * Math.PI * 18;
+  return <div className={cn("rounded-xl", compact ? "" : "border border-slate-100 bg-slate-50/70 p-3.5")}>
+    <div className="flex items-center gap-3"><div className="relative grid size-11 place-items-center"><svg viewBox="0 0 44 44" className="size-11 -rotate-90"><circle cx="22" cy="22" r="18" fill="none" stroke="currentColor" strokeWidth="4" className="text-slate-200" /><circle cx="22" cy="22" r="18" fill="none" stroke="currentColor" strokeWidth="4" strokeLinecap="round" strokeDasharray={circumference} strokeDashoffset={circumference * (1 - score / 100)} className={cn("transition-all duration-700", scoreTone(score))} /></svg><span className="absolute text-[11px] font-bold text-slate-800">{score}</span></div><div className="min-w-0"><p className={cn("text-sm font-semibold", scoreTone(score))}>{leadScoreLabel(score)}</p><p className="mt-0.5 text-xs text-slate-500">AI opportunity signal</p></div>{onToggle && <button onClick={onToggle} className="focus-ring ml-auto inline-flex size-8 items-center justify-center rounded-lg text-slate-400 hover:bg-white hover:text-indigo-600" aria-label="Explain lead score" aria-expanded={expanded}><ChevronDown size={16} className={cn("transition-transform", expanded && "rotate-180")} /></button>}</div>
+    {expanded && <div className="mt-3 border-t border-slate-200/80 pt-3"><p className="flex items-center gap-1.5 text-xs font-semibold text-slate-700"><Sparkles size={13} className="text-indigo-500" />Why this score?</p><ul className="mt-2 space-y-1.5 text-xs leading-5 text-slate-600"><li>• Pipeline stage and complete contact details are weighted.</li><li>• Budget, property need, and notes strengthen the signal.</li></ul><p className="mt-2 text-[11px] leading-4 text-slate-400">This is a frontend signal based on existing CRM fields, not a backend AI score.</p></div>}
+  </div>;
+}
